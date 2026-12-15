@@ -198,9 +198,9 @@ if __name__ == '__main__':
         elif age == '90wk':
             exps = ['MsBrainAgingSpatialDonor_2_0', 'MsBrainAgingSpatialDonor_2_1',
             'MsBrainAgingSpatialDonor_3_0', 'MsBrainAgingSpatialDonor_3_1', 'MsBrainAgingSpatialDonor_9_0',
-            'MsBrainAgingSpatialDonor_5_0', 'MsBrainAgingSpatialDonor_5_2', 'MsBrainAgingSpatialDonor_9_1',
+            'MsBrainAgingSpatialDonor_5_0', 'MsBrainAgingSpatialDonor_5_2',
             'MsBrainAgingSpatialDonor_6_0', 'MsBrainAgingSpatialDonor_5_1', ## only for S1, S3
-            'MsBrainAgingSpatialDonor_9_1', 'MsBrainAgingSpatialDonor_6_2']
+            'MsBrainAgingSpatialDonor_6_2']
             # 'MsBrainAgingSpatialDonor_6_1', 'MsBrainAgingSpatialDonor_9_2'   ## testing set
             categ, pos = load_data(exps)
             runner = Runner(args, seed, categ, pos, age, exps)
@@ -214,7 +214,7 @@ if __name__ == '__main__':
                     'MsBrainAgingSpatialDonor_11_0', 'MsBrainAgingSpatialDonor_12_0', 'MsBrainAgingSpatialDonor_12_1', 
                     'MsBrainAgingSpatialDonor_11_2','MsBrainAgingSpatialDonor_2_0', 'MsBrainAgingSpatialDonor_2_1',
                     'MsBrainAgingSpatialDonor_3_0', 'MsBrainAgingSpatialDonor_3_1', 'MsBrainAgingSpatialDonor_9_0',
-                    'MsBrainAgingSpatialDonor_5_0', 'MsBrainAgingSpatialDonor_5_2', 'MsBrainAgingSpatialDonor_9_1',
+                    'MsBrainAgingSpatialDonor_5_0', 'MsBrainAgingSpatialDonor_5_2',
                     'MsBrainAgingSpatialDonor_6_0', 'MsBrainAgingSpatialDonor_5_1', ## only for S1, S3
                     'MsBrainAgingSpatialDonor_6_2']
             categ, pos = load_data(exps)
