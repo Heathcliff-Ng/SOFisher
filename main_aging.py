@@ -180,8 +180,8 @@ if __name__ == '__main__':
         if age == '4wk':
             exps = ['MsBrainAgingSpatialDonor_1_0', 'MsBrainAgingSpatialDonor_8_0', 'MsBrainAgingSpatialDonor_4_1',
                     'MsBrainAgingSpatialDonor_4_2', 'MsBrainAgingSpatialDonor_7_0', 'MsBrainAgingSpatialDonor_7_2',
-                'MsBrainAgingSpatialDonor_4_0', 'MsBrainAgingSpatialDonor_8_1']   ## only for S1, S3
-            # 'MsBrainAgingSpatialDonor_7_1', 'MsBrainAgingSpatialDonor_8_2'   ## testing set
+                'MsBrainAgingSpatialDonor_4_0', 'MsBrainAgingSpatialDonor_7_1']   ## only for S1, S3
+            # 'MsBrainAgingSpatialDonor_8_1', 'MsBrainAgingSpatialDonor_8_2'   ## testing set
             categ, pos = load_data(exps)
             runner = Runner(args, seed, categ, pos, age, exps)
             runner.make_folders()
@@ -189,8 +189,8 @@ if __name__ == '__main__':
         elif age == '24wk':
             exps = ['MsBrainAgingSpatialDonor_10_0', 'MsBrainAgingSpatialDonor_10_2',
             'MsBrainAgingSpatialDonor_11_0', 'MsBrainAgingSpatialDonor_12_0', 'MsBrainAgingSpatialDonor_12_1', 
-            'MsBrainAgingSpatialDonor_11_2']   ## only for S1, S3
-            # 'MsBrainAgingSpatialDonor_11_1', 'MsBrainAgingSpatialDonor_10_1'   ## testing set
+            'MsBrainAgingSpatialDonor_10_1']   ## only for S1, S3
+            # 'MsBrainAgingSpatialDonor_11_1', 'MsBrainAgingSpatialDonor_11_2'   ## testing set
             categ, pos = load_data(exps)
             runner = Runner(args, seed, categ, pos, age, exps)
             runner.make_folders()
@@ -200,8 +200,8 @@ if __name__ == '__main__':
             'MsBrainAgingSpatialDonor_3_0', 'MsBrainAgingSpatialDonor_3_1', 'MsBrainAgingSpatialDonor_9_0',
             'MsBrainAgingSpatialDonor_5_0', 'MsBrainAgingSpatialDonor_5_2',
             'MsBrainAgingSpatialDonor_6_0', 'MsBrainAgingSpatialDonor_5_1', ## only for S1, S3
-            'MsBrainAgingSpatialDonor_6_2']
-            # 'MsBrainAgingSpatialDonor_6_1', 'MsBrainAgingSpatialDonor_9_2'   ## testing set
+            'MsBrainAgingSpatialDonor_6_1', 'MsBrainAgingSpatialDonor_6_2']
+            # 'MsBrainAgingSpatialDonor_9_1', 'MsBrainAgingSpatialDonor_9_2'   ## testing set
             categ, pos = load_data(exps)
             runner = Runner(args, seed, categ, pos, age, exps)
             runner.make_folders()
@@ -209,14 +209,13 @@ if __name__ == '__main__':
         else:
             exps = ['MsBrainAgingSpatialDonor_1_0', 'MsBrainAgingSpatialDonor_8_0', 'MsBrainAgingSpatialDonor_4_1',
                     'MsBrainAgingSpatialDonor_4_2', 'MsBrainAgingSpatialDonor_7_0', 'MsBrainAgingSpatialDonor_7_2',
-                    'MsBrainAgingSpatialDonor_4_0', 'MsBrainAgingSpatialDonor_8_1', 'MsBrainAgingSpatialDonor_10_0', 
-                    'MsBrainAgingSpatialDonor_10_2',
-                    'MsBrainAgingSpatialDonor_11_0', 'MsBrainAgingSpatialDonor_12_0', 'MsBrainAgingSpatialDonor_12_1', 
-                    'MsBrainAgingSpatialDonor_11_2','MsBrainAgingSpatialDonor_2_0', 'MsBrainAgingSpatialDonor_2_1',
-                    'MsBrainAgingSpatialDonor_3_0', 'MsBrainAgingSpatialDonor_3_1', 'MsBrainAgingSpatialDonor_9_0',
-                    'MsBrainAgingSpatialDonor_5_0', 'MsBrainAgingSpatialDonor_5_2',
-                    'MsBrainAgingSpatialDonor_6_0', 'MsBrainAgingSpatialDonor_5_1', ## only for S1, S3
-                    'MsBrainAgingSpatialDonor_6_2']
+                    'MsBrainAgingSpatialDonor_2_0', 'MsBrainAgingSpatialDonor_2_1', 'MsBrainAgingSpatialDonor_10_0',
+                    'MsBrainAgingSpatialDonor_10_2', 'MsBrainAgingSpatialDonor_11_0',
+                    'MsBrainAgingSpatialDonor_6_0', 'MsBrainAgingSpatialDonor_5_1', 'MsBrainAgingSpatialDonor_10_1',
+                    'MsBrainAgingSpatialDonor_4_0','MsBrainAgingSpatialDonor_7_1',
+                    'MsBrainAgingSpatialDonor_12_0', 'MsBrainAgingSpatialDonor_12_1', 'MsBrainAgingSpatialDonor_3_0',
+                    'MsBrainAgingSpatialDonor_3_1', 'MsBrainAgingSpatialDonor_9_0', 'MsBrainAgingSpatialDonor_5_0',
+                    'MsBrainAgingSpatialDonor_5_2', 'MsBrainAgingSpatialDonor_6_1', 'MsBrainAgingSpatialDonor_6_2']
             categ, pos = load_data(exps)
             runner = Runner(args, seed, categ, pos, age, exps)
             runner.make_folders()
