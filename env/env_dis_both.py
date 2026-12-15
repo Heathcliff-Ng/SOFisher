@@ -114,6 +114,8 @@ class SpatOmics_dis():
         r_tau = np.sum(tau_counts)/20
         r_AD = r_Abeta * r_tau
 
+        # Overlapping FOVs are allowed. The overlap penalty is used only
+        # for reward shaping during training and excluded from hit counting during evaluation.
         if isEval:
             reward = 5 * r_AD
         else:

@@ -98,8 +98,10 @@ class SpatOmics_dis():
 
         cell_counts, AD_counts = self.measure()
         mk = np.array(cell_counts).flatten() 
-        r_AD = np.sum(AD_counts)  
+        r_AD = np.sum(AD_counts)
 
+        # Overlapping FOVs are allowed. The overlap penalty is used only
+        # for reward shaping during training and excluded from hit counting during evaluation.
         if isEval:
             reward = 5 * r_AD
         else:

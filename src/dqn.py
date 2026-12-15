@@ -88,11 +88,12 @@ class DQN:
         rewards_tensor = T.tensor(rewards, dtype=T.float).to(device)
         next_states_tensor = T.tensor(next_states, dtype=T.float).to(device)
         terminals_tensor = T.tensor(terminals).to(device)
- 
+
         with T.no_grad():
+            next_actions = self.q_eval.forward(next_states_tensor).argmax(dim=-1)
             q_ = self.q_target.forward(next_states_tensor)
             q_[terminals_tensor] = 0.0
-            target = rewards_tensor + self.gamma * T.max(q_, dim=-1)[0]        # natural DQN
+            target = rewards_tensor + self.gamma * q_[batch_idx, next_actions]  # Double DQN
         q = self.q_eval.forward(states_tensor)[batch_idx, actions]
  
         loss = F.mse_loss(q, target.detach())
