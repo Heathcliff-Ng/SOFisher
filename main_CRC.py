@@ -156,7 +156,7 @@ if __name__ == '__main__':
             next(reader)
             for row in reader:
                 data_categ.append(row[0:1])
-                data_pos.append([float(item)/100 for item in row[1:3]])
+                data_pos.append([float(item) for item in row[1:3]])
                 data_target.append(row[3:4])
         pos.append(np.array(data_pos))
         categ.append(np.array(data_categ))
